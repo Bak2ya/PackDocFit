@@ -1,13 +1,13 @@
 # PackDocFit
 
-**현재 웹 버전: v0.2.0 · Build 8**
+**Pack · Doc · Fit → PDF**
 
+| 제품 / Edition | 공식 안내 / Official information | 라이선스 / License |
+| --- | --- | --- |
+| Windows | [Windows 제품 소개 / Product page](https://bak2ya.github.io/PackDocFit/windows/) · [Microsoft Store](https://apps.microsoft.com/detail/9NDSDKMMT6ZS) · 출시 준비 중 / Release in preparation | MIT |
+| Web | [웹 편집기 실행 / Open the web editor](https://bak2ya.github.io/PackDocFit/) · v0.2.0 · Build 8 | [AGPL-3.0](LICENSE) |
 
-**Pack · Doc · Fit → PDF**  
-**PDF editor on the web.**
-
-🌐 **바로 실행 / Open Web App:** https://bak2ya.github.io/PackDocFit/  
-🪟 **Windows 버전 / Windows Releases:** https://github.com/Bak2ya/PackDocFit/releases
+[개인정보 / Privacy](https://bak2ya.github.io/PackDocFit/privacy/) · [라이선스 / Licenses](https://bak2ya.github.io/PackDocFit/licenses/) · [지원 / Support](https://bak2ya.github.io/PackDocFit/support/) · [업데이트 / Changelog](https://bak2ya.github.io/PackDocFit/changelog/)
 
 ---
 
@@ -53,15 +53,7 @@ PackDocFit은 정적 웹앱이며 PDF 파일 자체를 서버에 업로드하지
 
 ### Windows 버전
 
-PackDocFit의 기반이 된 기존 Windows PDF Editor도 함께 배포할 예정입니다.
-
-Windows 버전은 브라우저 버전과 달리 데스크톱 환경에서 직접 실행되며, 대용량 PDF나 네이티브 파일 작업이 필요한 경우 유용할 수 있습니다.
-
-Windows 실행 파일은 이 저장소의 **GitHub Releases**에서 배포합니다. 웹앱의 **PackDocFit 정보 → Windows 버전 다운로드** 버튼에서도 같은 Releases 페이지로 바로 이동할 수 있습니다.
-
-**https://github.com/Bak2ya/PackDocFit/releases**
-
-> Windows 실행 파일이 아직 Releases에 올라오지 않았다면 준비 중인 상태입니다. 기존 Windows 프로그램을 새 배포 파일로 올린 뒤 이 안내를 그대로 사용할 수 있습니다.
+PackDocFit Windows는 내 PC에서 실행되는 무료 PDF 편집기입니다. 병합, 페이지 편집, 주석, 문자인식(OCR), 문서 비교를 제공합니다. Microsoft Store 출시를 준비하고 있습니다. [Windows 제품 소개](https://bak2ya.github.io/PackDocFit/windows/)
 
 ### 정보 / 사용법
 
@@ -151,15 +143,7 @@ PackDocFit is a static web app. Your documents stay in your browser. MuPDF.js ha
 
 ### Windows version
 
-The existing Windows PDF Editor that PackDocFit is based on will also be distributed from this repository.
-
-The desktop build can be useful for users who prefer a native Windows application or work with large local documents.
-
-Windows builds are distributed through **GitHub Releases**. The same page is available from **About PackDocFit → Download Windows version** in the web app.
-
-**https://github.com/Bak2ya/PackDocFit/releases**
-
-> If no Windows executable is listed yet, the Windows release is still being prepared.
+PackDocFit Windows is a free desktop PDF editor for merging, editing, annotation, OCR, and document comparison. Its Microsoft Store release is in preparation. [Windows product page](https://bak2ya.github.io/PackDocFit/windows/)
 
 ### About / usage guide
 
@@ -217,7 +201,7 @@ npm run preview
 
 ## License
 
-PackDocFit is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**.
+PackDocFit Web is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**. PackDocFit Windows uses **MIT**. [Full license texts and third-party notices](https://bak2ya.github.io/PackDocFit/licenses/).
 
 MuPDF.js is also available under AGPL and commercial licensing terms. PackDocFit uses the AGPL-compatible open-source distribution.
 

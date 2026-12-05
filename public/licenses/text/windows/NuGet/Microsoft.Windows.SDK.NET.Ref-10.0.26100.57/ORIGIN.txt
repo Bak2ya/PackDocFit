@@ -1,0 +1,11 @@
+Microsoft.Windows.SDK.NET.dll and WinRT.Runtime.dll
+
+Runtime assemblies distributed with this application are from
+Microsoft.Windows.SDK.NET.Ref / 10.0.26100.57. The package name includes Ref,
+but the files that ship are the runtime projection and helper assemblies.
+
+Microsoft's Windows App SDK maintainers identify both assemblies as coming
+from C#/WinRT under the MIT license. The license text is in this directory.
+https://github.com/microsoft/WindowsAppSDK/issues/4361
+https://github.com/microsoft/CsWinRT/blob/master/LICENSE
+https://www.nuget.org/packages/Microsoft.Windows.SDK.NET.Ref/10.0.26100.57

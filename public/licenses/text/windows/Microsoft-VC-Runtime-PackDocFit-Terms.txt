@@ -1,0 +1,21 @@
+MICROSOFT VISUAL C++ RUNTIME — THIRD-PARTY COMPONENT TERMS
+
+PackDocFit's MIT license covers the PackDocFit code identified by its LICENSE file.
+The Microsoft Visual C++ runtime DLLs distributed with PackDocFit are Microsoft
+software. They are provided in object code, unmodified, solely for installation
+and use with PackDocFit. Microsoft retains all rights in the runtime.
+
+By accepting these terms you may install and use the runtime only as part of
+PackDocFit and as needed to run it. Preserve the Microsoft copyright and
+proprietary notices. Do not offer, sublicense, or distribute the runtime on its
+own, modify its files, or reverse engineer, decompile, or disassemble it, except
+to the extent these restrictions are prohibited by applicable law or a right
+is granted directly by Microsoft. A party distributing the PackDocFit binary
+under the publisher's authorization must preserve this notice and obtain the
+recipient's agreement to terms protecting the runtime at least as much as the
+applicable Microsoft Visual Studio license terms. Any separate rights granted
+by Microsoft and non-waivable consumer rights apply independently.
+
+See the applicable Visual Studio Community terms and Visual Studio REDIST list:
+https://visualstudio.microsoft.com/license-terms/vs2026-ga-community/
+https://learn.microsoft.com/en-us/visualstudio/releases/2026/redistribution
